@@ -2,6 +2,8 @@
 
 Extract multi-page PDF tables and headings into clean, LLM-ready Markdown files with preserved structure.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## The problem
 
 PDF tables are notoriously hard to extract cleanly. Multi-page tables get split, headers repeat, and cell formatting is lost. Existing tools output raw CSV or JSON that LLMs struggle to parse. This package extracts tables as properly formatted Markdown with heading context, merging multi-page continuations automatically.
